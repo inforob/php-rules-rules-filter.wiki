@@ -1,0 +1,1 @@
+this is a example for show one principle of S.**O**.L.I.D **Open-Close Principle**: A Class should be open to extension and close to modification.
